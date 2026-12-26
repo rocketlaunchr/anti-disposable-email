@@ -3308,7 +3308,6 @@ var DisposableList = map[string]struct{}{
 	"xjoi.com":                               {},
 	"xkx.me":                                 {},
 	"xl.cx":                                  {},
-	"xmail.com":                              {},
 	"xmailer.be":                             {},
 	"xmaily.com":                             {},
 	"xn--9kq967o.com":                        {},
